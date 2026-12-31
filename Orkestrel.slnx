@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Orkestrel.Playground/Orkestrel.Playground.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Orkestrel.Core/Orkestrel.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Orkestrel.Core.Tests/Orkestrel.Core.Tests.csproj" />
+  </Folder>
+</Solution>
